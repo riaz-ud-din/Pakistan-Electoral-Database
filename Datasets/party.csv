@@ -1,0 +1,579 @@
+PartyID,PartyShortName,PartyFullName
+P001,PML-Q,Pakistan Muslim League(Qayyum Group)
+P002,PPP,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P003,NAP-W,Pakistan National Awami Party (Wali Khan Group)
+P004,JUI-W.P,Jamiat Ulema-e-Islam (West Pakistan)
+P005,PML,Pakistan Masihi League
+P006,JI,Jamat e Islami Pakistan
+P007,Independent,Independent
+P008,PML-Coun,Pakistan Muslim League (Council)
+P009,PDP,Pakistan Democratic Party
+P010,MJUP,Markazi Jamiat-ul-Ulema Pakistan
+P011,A L,All Pakistan Awami League
+P012,PML-Conv,Pakistan Muslim League (Convention)
+P013,JUI-NI,All Pakistan Central Jamiat Ulema-e-Islam and Nizam-e-Islam
+P014,AL,All Pakistan Awami League
+P015,K.T,Khaksaar Tehreek
+P016,SKMP PMM,Sindh Karachi Mohajir Punjabi-Pathan Mutahida Mahaz
+P017,Khaksar The,Khaksaar Tehreek
+P018,PML-Council,Pakistan Muslim League (Council)
+P019,NAP-B,National Awami Party (Bhashani Group)
+P020,MJAHP,Markazi Jamiat-e-Ahle-Hadees Pakistan
+P021,PNL,Pakistan National League
+P022,SKMPP MM,Sindh Karachi Mohajir Punjabi-Pathan Mutahida Mahaz
+P023,SUF,Sindh United Front
+P024,JGMD,Jatiya Gana Mukti Dal
+P025,PNA,Pakistan National Allaince
+P026,IND,Independent
+P027,PML Q,Pakistan Muslim League(Qayyum Group)
+P028,JUI (Hazarvi),Jamiat Ulema-e-Islam (Hazarvi)
+P029,TI,Tahafuz-e-Islam
+P030,JUI-H,Jamiat Ulema-e-Islam (Hazarvi)
+P031,PIM,Pakistan Inqlabi Mahaz
+P032,pim,Pakistan Inqlabi Mahaz
+P033,PWP,Pakistan Worker's Party
+P034,PSP,Pakistan Socialist Party
+P035,PPNAP,Pakistan Pakhtunkhwa National Awami Party
+P036,JAM,Jammaat-e-Aalia Mujahideen
+P037,ANP,Awami National Party
+P038,JUI,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P039,ANP(A),Awami National Party (Ainee Group)
+P040,IJI,Pakistan Muslim League (Nawaz Group) / IJI
+P041,PAI,Pakistani Awami Ittehad
+P042,JUI-F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P043,PM-KP,Pakistan Mazdoor Kissan Party
+P044,HF,Hazara Front (Mahaz-e-Hazara)
+P045,JUI-D,Jamiat -Ul-Ulema-e-Pakistan (Darkhasti Group)
+P046,TNFJ,Tehreek -e-Nafaz-e-Fiqah-e-Jafaria
+P047,JIU-F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P048,PMA,Pakistan Milli Awami Ittehad (Pushtoonkhwa)
+P049,NPP (K),National People's Party (Khar Group)
+P050,JAHP,JAHP
+P051,NML-M,National Muslim League (Muhasba Group)
+P052,TIIP,Tehreek-e-Inqalab-e-Islam Pakistan
+P053,PML-N,Pakistan Muslim League (Nawaz Group) / IJI
+P054,TIIp,Tehreek-e-Inqalab-e-Islam Pakistan
+P055,PNP,Pakistan National Party
+P056,JUI- F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P057,Pai,Pakistani Awami Ittehad
+P058,JASP,Jamiat Ahl-e-Sunnat Pakistan
+P059,JUI - D,Jamiat -Ul-Ulema-e-Pakistan (Darkhasti Group)
+P060,PML (F),Pakistan Muslim League (Forward Block)
+P061,WP,Watan Party
+P062,PMKP,Pakistan Mazdoor Kissan Party
+P063,PNDA,Pakistan National Democratic Alliance
+P064,NDP,National Democratic Party
+P065,PMAI,Pakistan Milli Awami Ittehad (Pushtoonkhwa)
+P066,INDEP,Independent
+P067,NPP(K),National People's Party (Khar Group)
+P068,JUI(F),Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P069,PML-(MQ),Pakistan Muslim League (Malik Qasim Group)
+P070,MQM,Muttahda Qaumi Movement
+P071,PQMA,Pakistan Quami Mahaz-e-Azadi
+P072,PPIS,Punjabi Pakhtoon Ittehad Sindh
+P073,BNA,Bolachistan National Alliance
+P074,PDA,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P075,PAT,Pakistan Awami Tehreek
+P076,PK-MAP,Pakhtoonkhawa Milli Awami Party
+P077,PM-KP(FG),Mazdoor Kissan Party ( Fatehyab Group)
+P078,QIP,Qaumi Inqilab Party
+P079,HF,Hazara Front
+P080,JUP(Norani),Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P081,ju,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P082,FDA,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P083,PML(Q),Pakistan Muslim League(Qayyum Group)
+P084,JUP(N),Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P085,JAS,Jammat Ale-e-Sunnat
+P086,JUP (Noorani),Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P087,PPI,Punjabi Pakhtoon Ittehad (Sarwar Awan Group)
+P088,PML (Q),Pakistan Muslim League(Qayyum Group)
+P089,PML(J),Pakistan Muslim League(Qayyum Group)
+P090,JUP,Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P091,PTA,Pakistan Awami Tehreek
+P092,SQI,Saraiki Qaumi Ittehad
+P093,PSP,Pakistan Saraiki Party
+P094,JUP(F),Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P095,AT (PG),Awami Tehreek (Paeejo Group)
+P096,HPG,Haq Parast Group
+P097,SNF,Sindh National Front
+P098,IJI-F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P099,AT(PG),Awami Tehreek (Paeejo Group)
+P100,SNA-HG,Sindh National Alliance (Hamid Jatoi Group)
+P101,SNA-HJ,Sindh National Alliance (Hamida Khuhro Group)
+P102,PDA`,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P103,JUP-Noorani,Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P104,AT-PG,Awami Tehreek (Paeejo Group)
+P105,JUP-Niazi,Jamiat-Ul-Ulema-e-Islam (Niazi Group)
+P106,HUI-F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P107,PPI-MKH,Punjabi Pakhtoon Ittehad (Mir Hazar Khan Group)
+P108,PPI-SAG,Punjabi Pakhtoon Ittehad (Sarwar Awan Group)
+P109,JWP,Jamhori Wattan Party
+P110,BNM,Balochistan National Movement
+P111,PKM-AP,Pakhtoonkhawa Milli Awami Party
+P112,IND-F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P113,JUI,Jamiat-Ul-Ulema-e-Islam (Noorani Group)
+P114,PIF,Pakistan Islamic Front
+P115,IIM,Islami Jamhoori Mahaz
+P116,PK.MAP,Pakhtoonkhawa Milli Awami Party
+P117,PML(N),Pakistan Muslim League (Nawaz Group) / IJI
+P118,MDM,Mutahida Deeni Mahaz
+P119,PKQP,Pakhtoonkhawa Qaumi Party
+P120,PML(J),Pakistan Muslim League(Junejo Group)
+P121,IJM,Islami Jamhoori Mahaz
+P122,PML,Pakistan Muslim League (Nawaz Group) / IJI
+P123,PK-QP,Pakhtoonkhawa Qaumi Party
+P124,NDA,National Democratic Allaince
+P125,IPP,Islam Public Party
+P126,AFTP,Awami Falahi Tehrik Pakistan
+P127,PML(F),Pakistan Muslim League (Functional Group)
+P128,JMP,Jamiat-e-Mashaikh Pakistan
+P129,PBIP,PBIP
+P130,IMP,Jamiat-e-Mashaikh Pakistan
+P131,TI,Tehrik-e-Inqilab
+P132,PTI,Pakistan Tehreek e Inqilab
+P133,QIP,Qaumi Islami Party
+P134,APML(Z),APML(Z)
+P135,PLP,Pakistan Labour Party
+P136,SJF,Social Justice Front
+P137,IJN,IJN
+P138,GAP,Gharib Awami Party
+P139,DMD,Mutahida Deeni Mahaz
+P140,NPP,National Peoples Party
+P141,NDN,National Democratic Allaince
+P142,DIP,Dehat Itehad Party
+P143,SBC,Shaheed Bhutto Committee
+P144,HG,Haqiqi Group
+P145,GQM,Gharib Qaumi Movment
+P146,TPP,Tameer-e-Pakistan Party
+P147,ATIP,Awami Tehrik-e-Inqilab Pakistan
+P148,TII,Tehrik-e-Inqilab Islami
+P149,PIT,Pakistan Ittehad Tehreek
+P150,MKP(F),Mazdoor Kissan Party ( Fatehyab Group)
+P151,PKM(AF),Pakhtoonkhawa Milli Awami Party
+P152,BNM,Balochistan National Movement(Mengal)
+P153,PKM(Ap),Pakhtoonkhawa Milli Awami Party
+P154,BNM(H),Balochistan National Movement(Dr.Abdul Hayee Group)
+P155,BNM(M),Balochistan National Movement(Mengal)
+P156,PKM(AP),Pakhtoonkhawa Milli Awami Party
+P157,pnp,Pakistan National Party
+P158,AQP,Awami Qiadat Party
+P159,JUI(FG),Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P160,PTI,Pakistan Tehreek e Insaf
+P161,PPP(SB),Pakistan Peoples Pary Shaheed Bhutto
+P162,NPP(WG),National Peoples Party ( Workers Group )
+P163,PAK-MAP,Pakhtoonkhawa Milli Awami Party
+P164,TIP,Tehreek Islam Pakistan
+P165,PAP,Pakistan Aman Party
+P166,PPP (SB),Pakistan Peoples Pary Shaheed Bhutto
+P167,PML - J,Pakistan Muslim League(Junejo Group)
+P168,PPP-SB,Pakistan Peoples Pary Shaheed Bhutto
+P169,JUI (SG),Jamiat Ulema e Islam ( Sami ul Haq Group )
+P170,JUI- FG,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P171,JUI (FG),Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P172,PML (J),Pakistan Muslim League(Junejo Group)
+P173,InD,Independent
+P174,JML (J),Jinnah Muslim League
+P175,JUP,Jamiat e Ulema e Pakistan
+P176,iND,Independent
+P177,PPP (ZAB),Pakistan Peoples Party ZA Bhutto
+P178,PML - Q,Pakistan Muslim League ( Q ) Malik Ahmad Shuja Group
+P179,JMP,Jamiat Mashaikh Pakistan
+P180,PSL,Pakistan Saraiki Party
+P181,MIA-HP,Markazi Jamiat Ahle Hadis Pakistan
+P182,MIP,Muslim Ittehad Pakistan
+P183,JUI - F,Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P184,PML(J) (Chatha),Pakistan Muslim League ( J Chatta )
+P185,JUI - S,Jamiat Ulema e Islam ( Sami ul Haq Group )
+P186,KT,Khaksaar Tehreek
+P187,PMLN,Pakistan Muslim League (Nawaz Group) / IJI
+P188,ppp,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P189,PML(J Chatta),Pakistan Muslim League ( J Chatta )
+P190,pmL(J Chatta),Pakistan Muslim League ( J Chatta )
+P191,TI,Tehreek Istaqlal
+P192,AI,Awami Ittehad
+P193,SI,Sindh Ittehad
+P194,PTD,Pakistan Democratic Party
+P195,AIMP,Awami Inqilabi Mahaz Pakistan
+P196,JUI,Jamat Ulema e Islam
+P197,PML(J)(C,Pakistan Muslim League ( J Chatta )
+P198,PML (Chatta),Pakistan Muslim League ( J Chatta )
+P199,SPN,Saraiki national Party
+P200,PMI,Pakistan Milli Ittehad
+P201,SNP,Saraiki national Party
+P202,UNA,United National Allience
+P203,MQM(H),Muhajir Qaumi Movement ( Haqiqi )
+P204,AT,Awami Tehreek
+P205,MQM-H,Muhajir Qaumi Movement ( Haqiqi )
+P206,PML-J (Chatta),Pakistan Muslim League ( J Chatta )
+P207,PML-J,Pakistan Muslim League(Junejo Group)
+P208,PML (Functional),Pakistan Muslim League (Functional Group)
+P209,MWM,Muslim Welfare Movement
+P210,NPP-WG,National Peoples Party ( Workers Group )
+P211,PNP,Pakistan Nijat Party
+P212,PPP (Z.A. Bhutto),Pakistan Peoples Party ZA Bhutto
+P213,MKP(B),Mazdoor Kissan Party ( Kamil Bangash Group)
+P214,ST,Sunni Tehreek
+P215,BNP,Balochistan National Party
+P216,KJP,Kakar Jamhoori Party Pakistan
+P217,PML-Q (Malik Ahmed Suja Group),Pakistan Muslim League ( Q ) Malik Ahmad Shuja Group
+P218,JUI-SG,Jamiat Ulema e Islam ( Sami ul Haq Group )
+P219,JQM,Jamot Qaumi Movement
+P220,JIP,Jamat e Islami Pakistan
+P221,Muttahidda Majlis-e-Amal Pakistan,Muttahidda Majlis-e-Amal
+P222,Awami National Party,Awami National Party
+P223,Pakistan Tehreek-e-Insaf,Pakistan Tehreek e Insaf
+P224,Pakistan Muslim League(QA),Pakistan Muslim Leaugue Quaid e Azam
+P225,Pak Wattan Party,Pak Wattan Party
+P226,Pakistan Peoples Party Parliamentarians,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P227,Pakistan Awami Tehreek,Pakistan Awami Tehreek
+P228,Pakistan Peoples party(Sherpao),Pakistan Peoples Party (Sherpao)
+P229,National Alliance,National Alliance
+P230,Pakistan Muslim League(N),Pakistan Muslim League (Nawaz Group) / IJI
+P231,Pakistan Muslim League(Z),Pakistan Muslim League Z
+P232,Pakistan Peoples Party(Sherpao),Pakistan Peoples Party (Sherpao)
+P233,Pakistan Mazdoor Kissan Party,Pakistan Mazdoor Kissan Party
+P234,Pakistan Pakhtoonkhawa Milli Awami Party,Pakhtoonkhawa Milli Awami Party
+P235,Qaumi Jamhoori Party,Qaumi Jamhoori Party
+P236,Hazara Qaumi Mahaz,Hazara Qaumi Mahaz
+P237,Pakistan Muslim League(J),Pakistan Muslim Leaugue (Jinnah)
+P238,Muttahida Qaumi Movement,Muttahda Qaumi Movement
+P239,Pakistan Awami party,Pakistan Awami Party
+P240,Indepndent,Independent
+P241,Nizam-e-Mustafa Party,Nazim e Mustafa Party
+P242,pakistan Social Democratic party,Pakistan Social Democratic party
+P243,Qaumi Tahaffaz party,Qaumi Tahaffaz party
+P244,Pakistan Democratic Party,Pakistan Democratic Party
+P245,Pakistan Freedom Party,Pakistan Freedom Party
+P246,Hazara Quami Mahaz,Hazara Qaumi Mahaz
+P247,Tameer-e-Pakistan Party,Tameer-e-Pakistan Party
+P248,Shan-e-Pakistan Party,Shan-e-Pakistan Party
+P249,Sunni Tehreek,Sunni Tehreek
+P250,Tehrik-e-Istaqlal,Tehreek Istaqlal
+P251,Qaumi Inqilab Party,Qaumi Inqilab Party
+P252,Pakistan Peoples party(Shaheed Bhutto),Pakistan Peoples Pary Shaheed Bhutto
+P253,Pakistan mazdoor Kissan Party,Pakistan Mazdoor Kissan Party
+P254,Mohib-e-Wattan Nowjawan Inqilabion Ki Anjuman(MNAKA),Mohib-e-Wattan Nowjawan Inqilabion Ki Anjuman
+P255,Pakistan Gharib Party,Pakistan Gharib Party
+P256,Muttahida Qaumi Moement,Muttahda Qaumi Movement
+P257,Jamhoori Wattan Party,Jamhori Wattan Party
+P258,Pakistan Muslim League(F),Pakistan Muslim League (Functional Group)
+P259,Awami Qiadat Party,Awami Qiadat Party
+P260,National People Party Worker Group,Mohahar Qaumi Movemnet Pakistan
+P261,JamiatUlema-e-pakistan(Nifaz-e-Shariat),JamiatUlema-e-pakistan(Nifaz-e-Shariat)
+P262,Labour Party Pakistan,Labour Party Pakistan
+P263,Pakistan Awami Tehrik-e-Inqilab,Pakistan Awami Tehreek
+P264,Markazi Jamat-al-Hadais,Markazi Jamat al Hadais
+P265,Tehreek Hussainia Pakistan,Tehreek Hussainia Pakistan
+P266,Nazim-e-Mustafa,Nazim e Mustafa Party
+P267,Saraiki Sooba Movement Pakistan,Saraiki Sooba Movement Pakistan
+P268,Pakistan Seriaki Party,Pakistan Saraiki Party
+P269,Nazim-e-Mistafa,Nazim e Mustafa Party
+P270,Pakistan Shia Political Party,Pakistan Shia Political Party
+P271,Pakistan Democratic party,Pakistan Democratic Party
+P272,Independentt,Independent
+P273,Pakistan Peoples Party Parliamentarian,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P274,Pakistan peoples Party Parlimentarians,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P275,Muttahidda Majlis-e-Amal,Muttahidda Majlis-e-Amal
+P276,Muttahida Qaumi Moment,Muttahda Qaumi Movement
+P277,Pakistan Mulim League(QA),Pakistan Muslim Leaugue Quaid e Azam
+P278,Pakistan Peoples Party(Sheed Bhutto),Pakistan Peoples Pary Shaheed Bhutto
+P279,Pakistan Peoples Party(Shaheed Bhutto),Pakistan Peoples Pary Shaheed Bhutto
+P280,Independent (RETIRED),Independent
+P281,Sindh Urban-Rural Alliance,Sindh Urban-Rural Alliance
+P282,Mohajar Qaumi Movement Pakistan,Mohahar Qaumi Movemnet Pakistan
+P283,Mohajir Ittehad Tehrik,Mohajir Ittehad Tehrik
+P284,Awami Qaidat Party,Awami Qiadat Party
+P285,Pak Muslim Alliance,Pak Muslim Alliance
+P286,Pakistan peoples party(Sherpao),Pakistan Peoples Party (Sherpao)
+P287,PAK MUSLIM ALLIANCE,Pak Muslim Alliance
+P288,Laboyr Party Pakistan,Labour Party Pakistan
+P289,Sindh Urban-Rurel Alliance,Sindh Urban-Rural Alliance
+P290,Pakistan Muslim League (QA),Pakistan Muslim Leaugue Quaid e Azam
+P291,Pakistan Ittehad Tehreek,Pakistan Ittehad Tehreek
+P292,Muthida Qaumi Movement,Muttahda Qaumi Movement
+P293,Pakista Muslim League(J),Pakistan Muslim Leaugue (Jinnah)
+P294,Pakistan Peoples Party Parlimentarians,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P295,Pakistan Awami Party,Pakistan Awami Party
+P296,Labour Party Pakistan(Krandi),Labour Party Pakistan (Krandi)
+P297,Balochistan National Democratic Party,Balochistan National Democratic Party
+P298,Pakistan Tahreek-e-Insaf,Pakistan Tehreek e Insaf
+P299,Istiqlil Party,Istiqlil Party
+P300,Pakistan Workers Party,Pakistan Workers Party
+P301,Balochistan National Party,Balochistan National Party
+P302,Balochistan National Movement,Balochistan National Movement
+P303,Ittehad Milli Hazara,Ittehad Milli Hazara
+P304,Balohistan National Movement,Balochistan National Movement
+P305,Kakar Jamhoori Party Pakistan,Kakar Jamhoori Party Pakistan
+P306,Jamote Qami Movement,Jamot Qaumi Movement
+P307,Balochistan National Congress,Balochistan National Congress
+P308,Mutthida Majlis-e-Amal Pakistan (MMA),Muttahidda Majlis-e-Amal
+P309,Awami Himayat Tehreek Pakistan,Awami Himayat Tehreek Pakistan
+P310,Pakistan Peoples Party (Shaheed Bhutto),Pakistan Peoples Pary Shaheed Bhutto
+P311,Muttahida Qaumi Movement Pakistan,Muttahda Qaumi Movement
+P312,Pakistan Peoples Party,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P313,Pakistan Muslim League (N),Pakistan Muslim League (Nawaz Group) / IJI
+P314,Pakistan Muslim League,Pakistan Muslim Leaugue Quaid e Azam
+P315,Pakistan Peoples Party (Sherpao),Pakistan Peoples Party (Sherpao)
+P316,Pakistan Muhafiz Party,Pakistan Muhafiz Party
+P317,Pakistan Bachao Party,Pakistan Bachao Party
+P318,Pakistan Citizen Movement,Pakistan citizen Movement
+P319,Pakistan Tehrek-e-Inqalab,Pakistan Tehreek e Inqilab
+P320,Pakistan Aman Party,Pakistan Aman Party
+P321,Pakistan Qaumi Party,Pakistan Quami Party
+P322,Jamait Ahle-Hadith Pakistan (Elahi Zaheer),Jamit Ahle Hadith Pakistan - Elahi Zheer
+P323,Markazi Jamiat Ulema-e-Pakistan (FK),Markazi Jamiat Ulema e Pakistan FK
+P324,Punjab National Party,Punjab National Party
+P325,Azad Pakistan Party,Azad Pakistan Party
+P326,Jamiat Ulama-e-Islam (S),Jamiat Ulama e Islam S
+P327,Pasban,Pasban
+P328,Independent (Retired),Independent
+P329,Pakistan Muslim League (F),Pakistan Muslim League (Functional Group)
+P330,Sindh United Party,Sindh United Party
+P331,National Peoples Party,National Peoples Party
+P332,Pakistan Qaumi League,Pakistan Qaumi League
+P333,Hazara Democratic Party,Hazara Democratic Party
+P334,Balochistan National Party (Awami),Balochistan National Party (Awami)
+P335,National Party,National Party
+P336,MUTAHIDA DEENI MAHAZ,Mutahida Deeni Mahaz
+P337,Tehreek-e-Tahaffuze Pakistan,Tehreek-e-Tahaffuze Pakistan
+P338,Jamiat Ulama-e-Islam (F),Jamiat Ulema e Islam ( Fazl ur Rahman Group )
+P339,Jamaat-e-Islami Pakistan,Jamat e Islami Pakistan
+P340,Qaumi Watan Party (Sherpao),Qaumi Watan Party (Sherpao)
+P341,Muttahidda Qaumi Movement,Muttahda Qaumi Movement
+P342,Jamiat Ulma-e-Pakistan (Noorani),Jamiat Ulma-e-Pakistan (Noorani)
+P343,All Pakistan Muslim League,All Pakistan Muslim League
+P344,Pukhtoonkhwa Milli Awami Party,Pakhtoonkhawa Milli Awami Party
+P345,Qoumi Wattan Party,Qoumi Wattan Party
+P346,Jannat Pakistan Party,Jannat Pakistan Party
+P347,Tehreek-e-Ittehad Ummat Pakistan,Tehreek-e-Ittehad Ummat Pakistan
+P348,Awami Jamhuri Ittehad Pakistan,Awami Jamhuri Ittehad Pakistan
+P349,Pak Justice Party,Pak Justice Party
+P350,Awami Warkers Party,Awami Warkers Party
+P351,Tehrik-e-Masawaat,Tehrik-e-Masawaat
+P352,Tehreek-e-Suba Hazara,Tehreek-e-Suba Hazara
+P353,Pakistan Muslim League (Safdar),Pakistan Muslim League (Safdar)
+P354,Awami Muslim League Pakistan,Awami Muslim League Pakistan
+P355,Hazara Awami Ittehad Pakistan,Hazara Awami Ittehad Pakistan
+P356,Pakistan Muslim League “H” Haqiqi,Pakistan Muslim League “H” Haqiqi
+P357,Mohajir Qaumi Movement Pakistan,Mohahar Qaumi Movemnet Pakistan
+P358,Pakistan Saraiki Party,Pakistan Saraiki Party
+P359,Pakistan Muslim League (J),Pakistan Muslim League(Junejo Group)
+P360,Jamiat Ulama-e-Islam (S),Jamiat Ulema e Islam ( Sami ul Haq Group )
+P361,Jamiat Ulama-e-Islam Nazryati Pakistan,Jamiat Ulama-e-Islam Nazryati Pakistan
+P362,Pakistan Muslim League-Muttahida,Pakistan Muslim League-Muttahida
+P363,Mutahidda Qabil Party,Mutahidda Qabil Party
+P364,Pakistan Justice Party,Pakistan Justice Party
+P365,Christian Progressive Movement,Christian Progressive Movement
+P366,Pakistan Sunni Tehreek,Sunni Tehreek
+P367,Markazi Jamiat Mushaikh Pakistan,Jamiat Mashaikh Pakistan
+P368,Islamic Republican Party,Islamic Republican Party
+P369,Pakistan Falah Party,Pakistan Falah Party
+P370,Communist Party of Pakistan,Communist Party of Pakistan
+P371,Majlis-e-Wahdat-e-Muslimeen Pakistan,Majlis-e-Wahdat-e-Muslimeen Pakistan
+P372,Pakistan Insani Haqook Party,Pakistan Insani Haqook Party
+P373,Aalay Kalam Ullah Farman Rasool (saw),Aalay Kalam Ullah Farman Rasool (saw)
+P374,Islami Tehreek Pakistan,Islami Tehreek Pakistan
+P375,Awami Workers Party,Awami Warkers Party
+P376,Istehkaam-e-Pakistan Movement,Istehkaam-e-Pakistan Movement
+P377,Sunni Ittehad Council,Sunni Ittehad Council
+P378,Awami Justice Party Pakistan,Awami Justice Party Pakistan
+P379,Pakistan National Muslim League,Pakistan National Muslim League
+P380,Mohib-e-Wattan Nowjawan Inqilabion Ki Anjuman,Mohib-e-Wattan Nowjawan Inqilabion Ki Anjuman
+P381,Pakistan Islami Justice Party,Pakistan Islami Justice Party
+P382,MustaqbIl Pakistan,MustaqbIl Pakistan
+P383,Ghareeb Awam Party,Gharib Awami Party
+P384,Pakistan Muhajir League,Pakistan Muhajir League
+P385,All Pakistan Youth Working Party,All Pakistan Youth Working Party
+P386,Tehreek-e-Istehkaam Pakistan,Tehreek-e-Istehkaam Pakistan
+P387,Istiqlal Party,Istiqlil Party
+P388,Pakistan Muslim League Council,Pakistan Muslim League (Council)
+P389,Jamiat Ulma-e-Pakistan (Niazi),Jamiat Ulma-e-Pakistan (Niazi)
+P390,MUTTHIDA MAJLIS-E-AMAL PAKISTAN,Muttahidda Majlis-e-Amal
+P391,Tehreek-e-Wafaq Pakistan,Tehreek-e-Wafaq Pakistan
+P392,Aap Janab Sarkar Party,Aap Janab Sarkar Party
+P393,Pakistan Muhafiz Watan Party,Pakistan Muhafiz Party
+P394,Pakistan Muhammadi Party,Pakistan Muhammadi Party
+P395,Karwan-i-Millat Pakistan,Karwan-i-Millat Pakistan
+P396,Islami Inqalab Party,Islami Inqalab Party
+P397,Qaumi Tahaffaz Party of Pakistan,Qaumi Tahaffaz party
+P398,All Pakistan Bayrozgar Party,All Pakistan Bayrozgar Party
+P399,Seraiki Sooba Movement Pakistan,Saraiki Sooba Movement Pakistan
+P400,Tehreek Tabdili Nizam Pakistan,Tehreek Tabdili Nizam Pakistan
+P401,Menecracy Action Party of Pakistan,Menecracy Action Party of Pakistan
+P402,Pakistan Kissan Ittehad,Pakistan Kissan Ittehad
+P403,Mutahida Baloch Movement Pakistan,Mutahida Baloch Movement Pakistan
+P404,Pakistan Human Rights Party,Pakistan Human Rights Party
+P405,Sairkistan Qaumi Ittehad,Saraiki Qaumi Ittehad
+P406,Bahawalpur National Awami Party,Bahawalpur National Awami Party
+P407,Sindh Dost Ittehad (SDI) Party,Sindh Dost Ittehad (SDI) Party
+P408,Sindh Taraqi Passand Party (STP),Sindh Taraqi Passand Party (STP)
+P409,Pakistan Brohi Party,Pakistan Brohi Party
+P410,Pakistan Conservative Party,Pakistan Conservative Party
+P411,Qomi Awami Tehreek,Qomi Awami Tehreek
+P412,Pakistan Muslim League (Sher-e-Bangal) A.K. Fazal-Ul-,Pakistan Muslim League (Sher-e-Bangal) A.K. Fazal-Ul-Haque)
+P413,Roshan Pakistan Muhaibban Wattan Party,Roshan Pakistan Muhaibban Wattan Party
+P414,Pakistan Muslim League Humkhiyal (Like Minded),Pakistan Muslim League Humkhiyal (Like Minded)
+P415,Pakistan Muslim League (Zehri Group),Pakistan Muslim League (Zehri Group)
+P416,Afgan Qomi Movement (Pakistan),Afgan Qomi Movement (Pakistan)
+P417,Jamote Qaumi Movement,Jamot Qaumi Movement
+P418,MMA,Muttahidda Majlis-e-Amal
+P419,PML N,Pakistan Muslim League (Nawaz Group) / IJI
+P420,APML,All Pakistan Muslim League
+P421,Pakistan Rah-e-Haq Party,Pakistan Reh-e- Haq Party
+P422,PKNAP,Pakhtoonkhawa Milli Awami Party
+P423,JUI Nazaryati Pakistan,Jamiat Ulama-e-Islam Nazryati Pakistan
+P424,AWP,Awami Warkers Party
+P425,TLP,Tehreek Labbaik Pakistan
+P426,PKMAP,Pakhtoonkhawa Milli Awami Party
+P427,ALLAH  O AKBAR,Allah-O-Akbar Tehreek
+P428,PSP,Pak Sarzameen Party
+P429,PML Q,Pakistan Muslim Leaugue Quaid e Azam
+P430,Qomi Watan Party,Qaumi Watan Party (Sherpao)
+P431,QWP,Qaumi Watan Party (Sherpao)
+P432,HAMDARD E WATAN PAKISTAN,Humdardan-e-Watan Pakistan
+P433,PJDP,Pakistan Justice and Democratic Party
+P434,Tehreek-e-Jawanan Party,Tehrik Jawanan Pakistan
+P435,Jamiat Ulma-e-Islam Nazryati Pakistan,Jamiat Ulama-e-Islam Nazryati Pakistan
+P436,Qaumi Watan Party,Qaumi Watan Party (Sherpao)
+P437,Tehreek Jawanan Pakistan,Tehrik Jawanan Pakistan
+P438,PAK FREDAM MOMENT,Pakistan Freedom Movement
+P439,PML Z,Pakistan Muslim League Z
+P440,PTI Gulalai,Pakistan Tehreek-e-Insaf-Gulalai
+P441,PJP,Pakistan Justice and Democratic Party
+P442,Pasban Pakistan,Pasban
+P443,AMIN TRAQI PARTY,Amun Taraqqi Party
+P444,JAIPS,Jamiat Ulama e Islam S
+P445,JUI (S),Jamiat Ulama e Islam S
+P446,Pakistan Aman Tehreek,Pakistan Aman Party
+P447,Amun Taraqqi Party,Amun Taraqqi Party
+P448,Pak Sarzameen Party,Pak Sarzameen Party
+P449,JUI Pakistan S,Jamiat Ulama e Islam S
+P450,Pakistan Tehreek-e-Insaniat,Pakistan Tehreek-e-Insaniat
+P451,Jamiat Ulama-e-Islam Pakistan (S),Jamiat Ulama e Islam S
+P452,Mutahida Qabil Party,Mutahidda Qabil Party
+P453,Pak Rah e Haq,Pakistan Reh-e- Haq Party
+P454,MUTAHDA QABIL PARTY,Mutahidda Qabil Party
+P455,PAK AWAMI INQLAB LEAG,Pakistan Awami Inqalab
+P456,JUI S,Jamiat Ulama e Islam S
+P457,NP,National Party
+P458,TLI,Tehreek-e-Labbaik Islam
+P459,Hamdard-e-Watan Pakistan,Humdardan-e-Watan Pakistan
+P460,PAL,Pakistan Awami League
+P461,Aaam Loog Party Pakistan,Aam Log Party Pakistan
+P462,AMAN TERQATI PARTY,Amun Taraqqi Party
+P463,PTI Nizaryati,Pakistan Tehreek-e-Insaf (Nazriati)
+P464,PAK INSANI HAKOOQ PARTY,Pakistan Human Rights Party
+P465,Pakistan Sunni Tehreek,Pakistan Sunni Tehreek
+P466,FNP,Front National Pakistan
+P467,AMLP,Awami Muslim League Pakistan
+P468,Pakistan Awami League,Pakistan Awami League
+P469,Pakistan Welfare Party,Pakistan Welfare Party
+P470,Barabri Party Pakistan,Barabri Party Pakistan
+P471,Pakhtunkhwa Mili Paty,Pakhtoonkhawa Milli Awami Party
+P472,Pakistan Tehreek Insaniyat,Pakistan Tehreek-e-Insaniat
+P473,PAK JUSTIS & DP,Pakistan Justice and Democratic Party
+P474,BPP,Barabri Party Pakistan
+P475,PAK AWAMI RAJ,Pakistan Awami Raaj
+P476,PQAP,Pakistan Quami Yakjehti Party
+P477,PPP SB,Pakistan Peoples Pary Shaheed Bhutto
+P478,TLP ISLAM,Tehreek-e-Labbaik Islam
+P479,Pakistan Quami Yakjehti Party,Pakistan Quami Yakjehti Party
+P480,PAK SUNI,Pakistan Sunni Tehreek
+P481,PTI N,Pakistan Tehreek-e-Insaf (Nazriati)
+P482,Aam Awaam Party,Pakistan Muslim League (Nawaz Group) / IJI
+P483,PTI G,Pakistan Tehreek-e-Insaf-Gulalai
+P484,MUSTAQBIL PARTY,MustaqbIl Pakistan
+P485,APML (Jinnah),Pakistan Muslim Leaugue (Jinnah)
+P486,Pakistan Awami Raaj,Pakistan Awami Raaj
+P487,Pakistan Kisaan Itehad (Ch. Anwer),Pakistan Kissan Ittehad
+P488,Jamori Watan Party,Jamhori Wattan Party
+P489,MOVE ON,Move on Pakistan
+P490,PAK MUSLIM ALINCE,Pak Muslim Alliance
+P491,AMAN TARAKI PARTY,Amun Taraqqi Party
+P492,PAK Sunny party,Pakistan Sunni Tehreek
+P493,SIC,Sunni Ittehad Council
+P494,BRABRI PARTY,Barabri Party Pakistan
+P495,PNML,Pakistan National Muslim League
+P496,PFM,Pakistan Freedom Movement
+P497,Mustaqbil Pakistan,MustaqbIl Pakistan
+P498,LTP,Tehreek Labbaik Pakistan
+P499,BARERY PARTY,Barabri Party Pakistan
+P500,ATP,Amun Taraqqi Party
+P501,Aman Taraqi Party,Amun Taraqqi Party
+P502,PQYP,Pakistan Quami Yakjehti Party
+P503,ROSHAN PAKISTAN,Roshan Pakistan League
+P504,PTI (Nazaryati),Pakistan Tehreek-e-Insaf (Nazriati)
+P505,Pak human party,Pakistan Human Party
+P506,Pakistan Human Party,Pakistan Human Party
+P507,Pakistan Qomi Yakjehti Party,Pakistan Quami Yakjehti Party
+P508,Pakistan Muslim League Organization,Pakistan Muslim League Organization
+P509,AWAM LEEK,Awam League
+P510,PAK SARAIKI PARTY,Pakistan Saraiki Party
+P511,PTL,Tehreek Labbaik Pakistan
+P512,PAK KISAN ATHAD,Pakistan Kissan Ittehad
+P513,PAR,Pakistan Awami Raaj
+P514,MP,MustaqbIl Pakistan
+P515,TTNP,Tehreek Tabdili Nizam Pakistan
+P516,PAK AWAMI TAHREEK,Pakistan Awami Tehreek
+P517,SDP,Saraikistan Democratic Party
+P518,PHP,Pakistan Human Party
+P519,PAK KASAN ITHAD CH.ANWAR,Pakistan Kissan Ittehad
+P520,JAMHURI WATAN PARTY,Jamhori Wattan Party
+P521,Pakistan Awami Raj,Pakistan Awami Raaj
+P522,PSD,Pakistan Supreme Democratic
+P523,PTI Nazaryati,Pakistan Tehreek-e-Insaf (Nazriati)
+P524,PAK NATIONAL MUSLIM LEEK,Pakistan National Muslim League
+P525,Jamiat Ulma Pakistan Noorani,Jamiat Ulma-e-Pakistan (Noorani)
+P526,Aam Admi Tehreek Pakistan,Pakistan Peoples Party/ Pakistan Democratic Allliance
+P527,PST,Pakistan Sunni Tehreek
+P528,APML-J,Pakistan Muslim Leaugue (Jinnah)
+P529,MQM Pakistan,Muttahida Qaumi Movement Pakistan
+P530,GDA,Grand Democratic Alliance
+P531,Majlis Wahdat ul Muslimeen Pakistan,Majlis-e-Wahdat-e-Muslimeen Pakistan
+P532,PPP SP,Pakistan Peoples Pary Shaheed Bhutto
+P533,Tabdeli Pasand Party Pakistan,Tabdeeli Pasand Party (Pakistan)
+P534,PAK FALAH PARTY,Pakistan Falah Party
+P535,SINDH UNITED PARTY,Sindh United Party
+P536,Tabdili Pasand Party Pakistan,Tabdeeli Pasand Party (Pakistan)
+P537,PSZ,Pak Sarzameen Party
+P538,TABDEELI PASAND,Tabdeeli Pasand Party (Pakistan)
+P539,SINDH UNITED,Sindh United Party
+P540,Mahajir Qomi Movement Pakistan,Mohahar Qaumi Movemnet Pakistan
+P541,SUP (Sindh United Party),Sindh United Party
+P542,JANAT PAK PARTY,Jannat Pakistan Party
+P543,Muhajir QMP,Mohahar Qaumi Movemnet Pakistan
+P544,Muttahida Qaumi Movement Pakistan,Muttahida Qaumi Movement Pakistan
+P545,Tehreek-e-Suba Hazara Pakistan,Tehreek-e-Suba Hazara Pakistan
+P546,Pakistan Muslim Alliance,Pak Muslim Alliance
+P547,Pasban Pakistan.,Pasban
+P548,JUI (Noorani),Jamiat Ulma-e-Pakistan (Noorani)
+P549,PMA,Pak Muslim Alliance
+P550,PML (Sher-e-Bangal),Pakistan Muslim League (Sher-e-Bangal) A.K. Fazal-Ul-Haque)
+P551,MOHAJIR MQM,Mohahar Qaumi Movemnet Pakistan
+P552,PMP,Peoples Movement of Pakistan
+P553,Brabari Party Pakistan,Barabri Party Pakistan
+P554,PJ & DP,Pakistan Justice and Democratic Party
+P555,Rah-e-Haq Party,Pakistan Reh-e- Haq Party
+P556,PMAP,Pakhtoonkhawa Milli Awami Party
+P557,Pashtonkhwa Milli Awami Party,Pakhtoonkhawa Milli Awami Party
+P558,JUI (Sami ul Haq),Jamiat Ulama e Islam S
+P559,Pakistan Kisan Itehad (Ch. Anwar),Pakistan Kissan Ittehad
+P560,Pasiban Pakistan,Pasban
+P561,MWMP,Majlis-e-Wahdat-e-Muslimeen Pakistan
+P562,BAP,Balochistan Awami Party
+P563,JUI PAK,Jamiat Ulama e Islam S
+P564,TJP,Tehrik Jawanan Pakistan
+P565,PRHP,Pakistan Reh-e- Haq Party
+P566,JUS PS,Jamiat Ulama e Islam S
+P567,JUI N,Jamiat Ulama-e-Islam Nazryati Pakistan
+P568,PNP,Balochistan National Party
+P569,PNM,Balochistan National Movement
+P570,BNP (Awami),Balochistan National Party (Awami)
+P571,All Pakistan Tehreek,All Pakistan Tehreek
+P572,HDP,Hazara Democratic Party
+P573,JAINP,Jamiat Ulama-e-Islam Nazryati Pakistan
+P574,JAIPN,Jamiat Ulama e Islam S
+P575,BNPA,Balochistan National Party (Awami)
+P576,National Peace Council Party,National Peace Council Party
+P577,JUI-NAZRAITI PAKISTAN,Jamiat Ulama-e-Islam Nazryati Pakistan
+P578,BNP-AWAMI,Balochistan National Party (Awami)

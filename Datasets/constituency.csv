@@ -1,0 +1,954 @@
+ConstituencyID,District,Division,Province,Zone,Region
+NA-1,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-2,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-3,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-4,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-5,Hazara,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-6,Hazara,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-7,Hazara,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-8,Hazara,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-9,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-10,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-11,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-12,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-13,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-14,Bannu,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-15,Chitral,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-16,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-17,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-18,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-19,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-20,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-21,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-22,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-23,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-24,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-25,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-26,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-27,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-28,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-29,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-30,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-31,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-32,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-33,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-34,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-35,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-36,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-37,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-38,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-39,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-40,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-41,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-42,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-43,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-44,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-45,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-46,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-47,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-48,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-49,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-50,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-51,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-52,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-53,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-54,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-55,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-56,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-57,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-58,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-59,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-60,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-61,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-62,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-63,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-64,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-65,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-66,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-67,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-68,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-69,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-70,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-71,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-72,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-73,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-74,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-75,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-76,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-77,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-78,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-79,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-80,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-81,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-82,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-83,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-84,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-85,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-86,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-87,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-88,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-89,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-90,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-91,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-92,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-93,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-94,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-95,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-96,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-97,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-98,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-99,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-100,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-101,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-102,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-103,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-104,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-105,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-106,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-107,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-108,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-109,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-110,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-111,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-112,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-113,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-114,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-115,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-116,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-117,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-118,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-119,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-120,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-121,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-122,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-123,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-124,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-125,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-126,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-127,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-128,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-129,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-130,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-131,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-132,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-133,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-134,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-135,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-136,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-137,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-138,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-5,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-6,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-7,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-8,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-10,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-11,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-12,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-13,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-14,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-15,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-16,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-17,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-18,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-19,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-20,Bannu,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-21,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-22,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-23,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-24,Chitral,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-25,Malakand,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-26,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-27,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-28,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-29,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-30,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-31,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-32,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-33,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-34,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-35,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-36,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-37,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-38,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-39,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-40,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-41,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-42,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-43,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-44,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-45,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-46,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-47,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-48,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-49,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-50,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-51,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-52,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-53,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-54,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-55,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-56,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-57,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-58,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-59,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-60,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-61,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-62,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-63,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-64,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-65,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-66,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-67,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-68,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-69,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-70,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-71,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-72,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-73,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-74,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-75,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-76,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-77,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-78,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-79,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-80,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-81,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-82,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-83,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-84,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-85,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-86,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-87,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-88,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-89,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-90,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-91,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-92,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-93,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-94,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-95,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-96,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-97,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-98,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-99,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-100,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-101,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-102,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-103,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-104,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-105,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-106,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-107,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-108,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-109,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-110,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-111,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-112,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-113,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-114,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-115,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-116,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-117,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-118,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-119,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-120,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-121,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-122,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-123,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-124,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-125,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-126,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-127,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-128,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-129,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-130,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-131,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-132,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-133,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-134,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-135,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-136,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-137,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-138,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-139,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-140,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-141,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-142,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-143,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-144,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-145,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-146,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-147,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-148,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-149,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-150,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-151,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-152,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-153,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-154,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-155,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-156,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-157,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-158,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-159,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-160,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-161,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-162,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-163,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-164,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-165,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-166,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-167,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-168,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-169,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-170,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-171,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-172,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-173,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-174,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-175,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-176,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-177,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-178,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-179,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-180,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-181,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-182,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-183,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-184,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-185,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-186,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-187,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-188,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-189,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-190,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-191,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-192,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-193,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-194,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-195,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-196,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-197,Sibi,Sibi Divisions,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-198,Sibi,Sibi Divisions,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-199,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-200,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-5,Charsadda,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-8,Swabi,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-9,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-10,Karak,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-11,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-14,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-17,Kohistan,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-19,Bannu,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-25,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-26,Malakand,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-43,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-44,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-47,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-48,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-49,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-50,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-51,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-52,Khushab,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-53,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-54,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-55,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-56,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-58,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-59,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-60,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-61,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-63,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-64,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-65,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-68,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-69,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-70,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-71,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-72,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-73,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-74,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-75,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-76,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-77,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-78,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-79,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-80,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-81,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-82,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-83,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-84,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-85,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-86,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-87,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-88,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-89,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-90,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-91,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-92,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-93,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-94,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-95,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-96,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-97,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-98,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-99,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-100,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-101,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-102,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-103,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-104,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-105,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-106,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-107,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-108,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-109,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-110,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-111,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-112,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-113,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-121,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-122,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-123,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-124,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-125,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-126,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-127,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-128,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-129,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-130,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-131,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-132,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-133,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-134,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-135,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-136,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-137,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-138,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-139,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-140,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-154,Shikarpur,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-155,Shikarpur,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-157,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-161,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-163,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-166,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-171,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-173,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-176,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-179,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-181,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-183,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-194,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-195,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-196,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-197,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-198,Pashin,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-199,Loralai,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-200,Zhob,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-201,Kachhi,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-202,Sibi,Sibi Divisions,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-203,Jaffarabad,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-204,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-205,Khuzdar,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-206,Las Bela,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-207,Kech,Makran Division,Balochistan,Zone-3 Makran Division,Kalat and Makran Region
+NA-4,Nowshera,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-27,Tribal Area,FATA Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-62,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-123,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-128,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-158,Naushahro Feroze,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-159,Naushahro Feroze,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-10,Zhob,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-13,Haripur,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-16,Batagram,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-20,Lakki Marwat,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-23,Buner,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-75,Hafizabad,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-83,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-84,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-90,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-91,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-117,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-118,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-153,Ghotki,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-174,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-175,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-201,Jhal Magsi,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-127,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-5,Nowshera,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-6,Nowshera,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-7,Charsadda,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-8,Charsadda,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-12,Swabi,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-13,Swabi,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-14,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-15,Karak,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-16,Hangu,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-17,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-18,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-19,Haripur,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-20,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-21,Tor Ghar,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-22,Batagram,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-23,Kohistan,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-24,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-25,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-26,Bannu,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-27,Lakki Marwat,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-28,Buner,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-29,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-30,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-31,Shangla,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-32,Chitral,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-33,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-34,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-35,Malakand,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-36,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-37,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-38,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-39,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-40,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-41,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-42,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-43,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-44,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-45,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-46,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-47,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-48,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-49,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-50,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-51,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-52,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-53,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-54,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-55,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-56,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-57,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-58,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-59,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-60,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-61,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-62,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-63,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-64,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-65,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-66,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-67,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-68,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-69,Khushab,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-70,Khushab,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-71,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-72,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-73,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-74,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-81,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-82,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-83,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-84,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-85,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-86,Chiniot,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-87,Chiniot,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-88,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-89,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-90,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-91,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-92,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-93,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-94,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-95,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-96,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-97,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-102,Hafizabad,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-103,Hafizabad,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-104,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-105,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-106,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-107,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-108,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-109,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-111,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-112,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-113,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-114,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-115,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-116,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-117,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-118,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-119,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-120,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-121,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-122,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-123,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-124,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-125,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-126,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-127,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-128,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-129,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-130,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-131,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-132,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-133,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-134,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-135,Nankana Sahib,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-136,Nankana Sahib,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-137,Nankana Sahib,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-138,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-139,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-140,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-141,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-142,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-143,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-144,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-145,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-146,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-147,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-148,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-149,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-150,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-151,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-152,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-153,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-154,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-155,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-156,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-157,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-158,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-159,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-160,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-161,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-162,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-163,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-164,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-165,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-166,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-167,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-168,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-169,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-170,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-171,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-172,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-173,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-174,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-175,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-176,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-177,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-178,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-179,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-180,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-181,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-182,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-183,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-184,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-185,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-186,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-187,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-188,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-189,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-190,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-191,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-192,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-193,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-194,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-195,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-196,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-197,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-198,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-199,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-200,Ghotki,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-201,Ghotki,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-202,Shikarpur,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-203,Sheikhupura,Lahore Division,Sindh,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-204,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-205,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-206,Qambar Shahdadkot,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-207,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-208,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-209,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-210,Kashmore,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-211,Naushahro Feroze,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-212,Naushahro Feroze,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-213,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-214,Shaheed Benazirabad,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-215,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-216,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-217,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-218,Matiari,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-219,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-220,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-221,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-222,Tando Muhammad Khan,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-223,Tando Allah Yar,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-224,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-225,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-226,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-227,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-228,Umerkot,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-229,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-230,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-231,Jamshoro,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-232,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-233,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-234,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-235,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-236,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-237,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-238,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-239,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-240,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-241,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-242,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-243,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-244,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-245,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-246,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-247,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-248,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-249,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-250,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-251,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-252,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-253,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-254,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-255,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-256,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-257,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-258,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-259,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-260,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-261,Pashin,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-262,Killa Abdullah,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-263,Loralai,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-264,Zhob,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-265,Sibi,Sibi Divisions,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-266,Nasirabad,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-267,Kachhi,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-268,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-269,Khuzdar,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-270,Awaran,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-271,Kharan,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-272,Kech,Makran Division,Balochistan,Zone-3 Makran Division,Kalat and Makran Region
+NA-1,Chitral,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-2,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-3,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-4,Swat,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-5,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-6,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-7,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-8,Malakand,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-9,Buner,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-10,Shangla,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-11,Kohistan,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-12,Batagram,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-13,Mansehra,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-14,Tor Ghar,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-15,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-16,Abbottabad,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-17,Haripur,Hazara Divison,KPK,Zone-4 (Hazara) Hazara Divison,Hazara
+NA-18,Swabi,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-19,Swabi,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-20,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-21,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-22,Mardan,Mardan Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-23,Charsadda,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-24,Charsadda,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-25,Nowshera,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-26,Nowshera,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-27,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-28,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-29,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-30,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-31,Peshawar,Peshawar Division,KPK,Zone-3 (Peshawar Valley) Peshawar & Mardan Divisions,Peshawar Valley
+NA-32,Kohat,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-33,Hangu,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-34,Karak,Kohat Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-35,Bannu,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-36,Lakki Marwat,Bannu Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-37,Tank,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-38,Dera Ismail Khan,DIKhan Division,KPK,"Zone-2 (South) Bannu, DIKhan, Kohat Divisions",KPK South
+NA-39,Dir,Malakand Division,KPK,Zone-1 (North) Malakand Division,KPK North
+NA-48,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-49,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-50,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-51,Tribal Area,FATA Division,KPK,Zone-new (Fata Tribal Area),KPK South
+NA-52,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-53,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-54,Islamabad,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-55,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-56,Attock,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-57,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-58,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-59,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-61,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-62,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-63,Rawalpindi,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-64,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-65,Chakwal,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-66,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-67,Jhelum,Rawalpindi Division,Punjab,Zone-1 (North) Rawalpindi Division,Punjab North
+NA-68,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-69,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-70,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-71,Gujrat,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-72,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-73,Sialkot,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-77,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-78,Narowal,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-80,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-81,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-82,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-83,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-84,Gujranwala,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-85,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-86,Mandi Bahauddin,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-87,Hafizabad,Gujranwala Division,Punjab,Zone-4 (Central -1) Gujranwala Division,Punjab Central
+NA-88,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-89,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-90,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-91,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-92,Sargodha,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-93,Khushab,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-94,Khushab,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-95,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-96,Mianwali,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-97,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-98,Bhakkar,Sargodha Division,Punjab,Zone-2 (West -1) Sargodha Division,Punjab West
+NA-99,Chiniot,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-100,Chiniot,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-101,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-102,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-104,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-105,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-106,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-107,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-108,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-109,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-110,Faisalabad,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-111,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-112,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-113,Toba Tek Singh,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-114,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-115,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-116,Jhang,Faisalabad Division,Punjab,Zone-3 (West -2) Faisalabad Division,Punjab West
+NA-117,Nankana Sahib,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-118,Nankana Sahib,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-119,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-120,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-121,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-122,Sheikhupura,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-131,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-132,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-133,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-134,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-135,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-136,Lahore,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-137,Kasur,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-141,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-142,Okara,Lahore Division,Punjab,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-145,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-146,Pakpattan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-147,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-148,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-149,Sahiwal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-150,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-151,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-152,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-153,Khanewal,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-154,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-155,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-156,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-157,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-158,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-159,Multan,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-160,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-161,Lodhran,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-162,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-163,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-164,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-165,Vehari,Multan Division,Punjab,Zone-6 (South -2) Multan Division,Punjab South
+NA-166,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-167,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-168,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-169,Bahawalnagar,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-170,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-171,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-172,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-173,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-174,Bahawalpur,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-175,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-176,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-177,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-178,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-179,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-180,Rahim Yar Khan,Bahawalpur Division,Punjab,Zone-8 (South -3) Bahawalpur Division,Punjab South
+NA-181,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-182,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-183,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-184,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-185,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-186,Muzaffargarh,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-187,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-188,Layyah,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-189,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-190,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-191,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-192,Dera Ghazi Khan,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-193,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-194,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-195,Rajanpur,Dera Ghazi Khan Division,Punjab,Zone-7 (South -2) Dera Ghazi Khan Division,Punjab South
+NA-196,Jacobabad,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-197,Kashmore,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-198,Shikarpur,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-199,Sheikhupura,Lahore Division,Sindh,Zone-5 (Central -2) Lahore Division,Punjab Central
+NA-200,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-201,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-202,Qambar Shahdadkot,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-203,Larkana,Larkana Division,Sindh,Zone-5 (North-2) Larkana Division,Interior Sindh
+NA-204,Ghotki,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-205,Ghotki,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-206,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-207,Sukkur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-208,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-209,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-210,Khairpur,Sukkur Division,Sindh,Zone-4 (North-1) Sukkur Division,Interior Sindh
+NA-215,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-216,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-217,Sanghar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-218,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-219,Mirpur Khas,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-220,Umerkot,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-221,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-222,Tharparkar,Mirpur Khas Division,Sindh,Zone-2 (East) Mirpur Khas Division,Interior Sindh
+NA-223,Matiari,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-224,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-225,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-226,Hyderabad,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-227,Tando Muhammad Khan,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-228,Tando Allah Yar,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-229,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-230,Badin,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-231,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-232,Thatta,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-233,Jamshoro,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-234,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-235,Dadu,Hyderabad Division,Sindh,Zone-3 (South) Hyderabad Division,Interior Sindh
+NA-236,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-237,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-238,Karachi City,Karachi Division,Sindh,Zone-1 (West) Karachi Division,Karachi Region
+NA-257,Zhob,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-258,Loralai,Zhob Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-259,Sibi,Sibi Divisions,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-260,Nasirabad,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-261,Jaffarabad,Nasirabad,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-262,Pashin,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-263,Killa Abdullah,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-264,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-265,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-266,Quetta,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-267,Kalat,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-268,Chagai,Quetta Division,Balochistan,"Zone-1 (Quetta) Quetta, Zhob Divisions",Quetta Region
+NA-270,Kharan,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
+NA-271,Awaran,Kalat Division,Balochistan,"Zone-2 Kalat, Nasirabad,Sibi Divisions",Kalat and Makran Region
